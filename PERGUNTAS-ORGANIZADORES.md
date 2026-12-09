@@ -47,6 +47,8 @@ O grave foi aplicado por ser a mesma raiz de *pɨnɨ̀g*, sem instrução direta
 
 ### f) Os narradores têm dois nomes  **[aberto]**
 
+✓ **Ponciano resolvido em 9/12/2026**, por informação do editor: o nome é **Ponciano Ramos Salustiano**, e entrou em todas as ocorrências (créditos, ficha, rosto, “Como foi feito”, EPUB; agradecimentos do *Hupd’äh*; fonte dos excertos no capítulo de Paiva do *Xamanismos*; publicidade do modelo, do *Alice* e do *Gato preto*). Mário Pires × “Mario Andrade Pires” segue aberto.
+
 | | créditos | "Como foi feito" |
 |---|---|---|
 | primeiro | "**Mário** Pires" | "senhor **Mario Andrade** Pires" (sem acento) |
